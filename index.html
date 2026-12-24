@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para Pia Andrea Orellana Ormeño</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Great+Vibes&family=Quicksand:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <path id="heart" d="M12 22C10 20 1 14 1 7.7 1 1.1 9 .2 12 6 15 .2 23 1.1 23 7.7 23 14 14 20 12 22Z"/>
+      <path id="star" d="M12 0Q12.8 11.2 22 12 12.8 12.8 12 24 11.2 12.8 2 12 11.2 11.2 12 0"/>
+      <linearGradient id="cloud" x2="0" y2="1">
+        <stop stop-color="white"/><stop offset="1" stop-color="#e8f4fa" stop-opacity=".35"/>
+      </linearGradient>
+      <filter id="mist" x="-25%" y="-50%" width="150%" height="200%">
+        <feTurbulence baseFrequency=".012 .02" numOctaves="4" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="42" xChannelSelector="R" yChannelSelector="G"/>
+        <feGaussianBlur stdDeviation="5"/>
+      </filter>
+      <path id="bank" filter="url(#mist)" fill="url(#cloud)" d="M-90 320V40Q60 -30 124 96Q210 66 244 158Q350 118 390 232Q500 181 580 320Z"/>
+      <linearGradient id="fold" x2=".3" y2="1">
+        <stop stop-color="#fff"/><stop offset=".63" stop-color="#e8f6ff"/><stop offset="1" stop-color="#c4e7fa"/>
+      </linearGradient>
+      <linearGradient id="front" x2=".15" y2="1">
+        <stop stop-color="#c7e9fa"/><stop offset="1" stop-color="#f8fcff"/>
+      </linearGradient>
+      <linearGradient id="side" x2=".85" y2=".5">
+        <stop stop-color="#edf9ff"/><stop offset="1" stop-color="#a8d8f0"/>
+      </linearGradient>
+      <linearGradient id="wax" x2=".25" y2="1">
+        <stop stop-color="#d5f4ff"/><stop offset=".36" stop-color="#90d3f2"/><stop offset=".87" stop-color="#68b6dc"/><stop offset="1" stop-color="#a8d8f0"/>
+      </linearGradient>
+      <g id="sprig" stroke="#83bfde" stroke-width="1.3" fill="#b8e0f5">
+        <path fill="none" d="M23 274Q46 239 110 234M41 255Q56 237 58 217M68 242Q89 242 101 255"/>
+        <path d="M58 224Q48 212 62 200Q66 212 58 224M51 241Q36 235 40 219Q51 227 51 241M62 244Q60 228 78 221Q76 236 62 244M80 239Q92 221 110 223Q100 235 80 239M91 235Q111 227 126 237Q110 242 91 235M77 242Q88 258 104 256Q95 245 77 242M53 248Q66 262 82 257Q71 247 53 248M35 262Q50 276 65 266Q52 259 35 262"/>
+        <circle cx="82" cy="211" r="3"/><circle cx="27" cy="243" r="3"/><circle cx="116" cy="254" r="2"/>
+      </g>
+    </defs>
+  </svg>
+  <div class="sky" aria-hidden="true">
+    <svg width="100%" height="100%" viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <use href="#bank" y="160" opacity=".58"/>
+      <use href="#bank" transform="translate(1440 65) scale(-.86 .9)" opacity=".62"/>
+      <use href="#bank" transform="translate(0 480) scale(1.6 1.65)"/>
+      <use href="#bank" transform="translate(1440 420) scale(-1.75 1.8)"/>
+      <use href="#bank" transform="translate(0 645) scale(2.4 1.2)"/>
+      <use href="#bank" transform="translate(1440 680) scale(-2 1.3)"/>
+    </svg>
+  </div>
+  <div id="lights" aria-hidden="true"></div>
+  <main>
+    <section id="cover" aria-labelledby="name">
+      <h1 id="name">
+        <span class="to"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg>Para<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg></span>
+        Pia Andrea <span>Orellana Ormeño</span>
+      </h1>
+      <div class="scene">
+        <svg class="plane" viewBox="0 0 300 200" aria-hidden="true">
+          <path d="M3 186C135 197 174 71 110 93S124 216 240 54" stroke="#76b9da" fill="none" stroke-width="2" stroke-dasharray="6 8" stroke-linecap="round"/>
+          <g stroke="#75b9dc" stroke-width="2" stroke-linejoin="round">
+            <path fill="white" d="M196 28 288 7 247 86 233 53Z"/>
+            <path fill="#a8d8f0" d="M233 53 288 7 222 46 220 72Z"/>
+            <path fill="#87ceeb" d="m220 72 13-19 4 10Z"/>
+          </g>
+        </svg>
+        <svg class="trail" viewBox="0 0 280 170" aria-hidden="true">
+          <path d="M0 5C33 144 197 155 171 84C154 42 85 138 264 150" stroke="#82bfdf" fill="none" stroke-width="2" stroke-dasharray="6 8" stroke-linecap="round"/>
+          <use href="#heart" transform="translate(238 126) rotate(15) scale(1.5)" fill="#87ceeb" stroke="white"/>
+        </svg>
+        <button id="open" aria-label="Abrir la carta para Pia" aria-describedby="hint">
+          <span class="envelope" aria-hidden="true">
+            <span class="note"><svg viewBox="0 0 24 24"><use href="#heart"/></svg></span>
+            <svg class="pocket" viewBox="0 0 460 300">
+              <path fill="url(#side)" d="M0 0 245 163 0 300Z"/>
+              <path fill="url(#side)" transform="translate(460) scale(-1 1)" d="M0 0 245 163 0 300Z"/>
+              <path class="edge" fill="url(#front)" stroke="white" stroke-width="2" d="M-3 300 213 141Q230 129 247 141L463 300Z"/>
+              <g opacity=".66"><use href="#sprig"/><use href="#sprig" transform="translate(460) scale(-1 1)"/></g>
+              <path fill="none" stroke="#91cbe7" stroke-dasharray="5 5" d="M11 15V289H449V15"/>
+            </svg>
+            <svg class="flap" viewBox="0 0 460 300">
+              <path fill="url(#fold)" stroke="white" stroke-width="2" d="M1 6Q1 1 8 1H452Q459 1 459 6L245 167Q230 178 215 167Z"/>
+              <path fill="none" stroke="#90c8e4" stroke-width="1.3" stroke-dasharray="5 5" d="M22 12H438L241 158Q230 166 219 158Z"/>
+            </svg>
+            <svg class="seal" viewBox="-5 -5 110 110">
+              <path fill="url(#wax)" stroke="#72b7da" d="M49 1Q60 -2 70 6Q86 8 90 23Q102 35 98 49Q103 64 92 75Q86 92 70 93Q56 103 42 98Q26 99 18 87Q3 81 4 65Q-4 51 3 38Q3 22 17 16Q25 2 38 4Z"/>
+              <circle cx="50" cy="50" r="40" fill="#76bde1" stroke="#c6eaff" stroke-width="3"/>
+              <circle cx="50" cy="51" r="37" fill="url(#wax)" stroke="#5ba3c7" stroke-width="2"/>
+              <use class="pulse" href="#heart" transform="translate(24 24) scale(2.16)" fill="white"/>
+              <path d="M9 39Q11 26 20 22M28 13 35 10M78 85 86 77" stroke="white" opacity=".8" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </button>
+      </div>
+      <p id="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6a1.6 1.6 0 0 1 3.2 0v5-2a1.6 1.6 0 0 1 3.2 0v2a1.6 1.6 0 0 1 3.2-.5V12a1.6 1.6 0 0 1 3.2 0v3q0 4-3 7H10L4 14q-1-3 2-2l2 2M3 7H1m4-4L3 1m7 0v1m5 2 2-2"/></svg>Presiona el sobre para abrirlo</p>
+    </section>
+    <section id="reading" hidden>
+      <div class="letter-layout">
+        <div id="slides" aria-hidden="true"></div>
+        <article>
+          <h2 tabindex="-1">Para ti, Pia <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg></h2>
+          <div id="text"></div>
+          <footer>Con muchísimo amor,<br><span id="signature"></span> <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg></footer>
+        </article>
+      </div>
+      <section id="album" aria-labelledby="memories">
+        <h2 id="memories">Nuestros recuerdos</h2>
+        <div id="gallery"></div>
+      </section>
+    </section>
+  </main>
+  <button id="music" class="round" hidden aria-label="Música de fondo" aria-pressed="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 18V5l13-3v13M8 9l13-3"/><ellipse cx="5" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="15" rx="3" ry="2.6"/></svg>
+  </button>
+  <dialog aria-label="Nuestros recuerdos">
+    <button class="round" id="close" aria-label="Cerrar" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <button class="round" id="prev" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4-8 8 8 8"/></svg></button>
+    <img id="photo" alt="Foto de Pia y yo">
+    <button class="round" id="next" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+    <output></output>
+  </dialog>
+</body>
+</html>
